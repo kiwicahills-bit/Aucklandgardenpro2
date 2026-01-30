@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Auckland Garden Pro",
+  "description": "A smart garden organizer tailored for Auckland's climate, featuring AI-powered pest diagnostics and seasonal care schedules.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
